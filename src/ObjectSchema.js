@@ -23,10 +23,6 @@ class ObjectSchema extends Schema {
   static getTypePredicate() {
     return (v) => v === undefined || isObjectOrNull(v);
   }
-
-  static getRequiredPredicate() {
-    return (v) => v !== undefined && v !== null;
-  }
 }
 
 export default ObjectSchema;

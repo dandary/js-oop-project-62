@@ -15,7 +15,7 @@ class Validator {
   }
 
   addValidator(type, name, fn) {
-    if (type in this.moreValidationFuncs && typeof fn === 'function') {
+    if (Object.hasOwn(this.moreValidationFuncs, type) && typeof fn === 'function') {
       this.moreValidationFuncs[type][name] = fn;
     }
     return this;

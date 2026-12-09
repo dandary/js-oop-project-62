@@ -11,10 +11,6 @@ class ArraySchema extends Schema {
   static getTypePredicate() {
     return (v) => v === undefined || v === null || Array.isArray(v);
   }
-
-  static getRequiredPredicate() {
-    return (v) => v !== undefined && v !== null;
-  }
 }
 
 export default ArraySchema;

@@ -16,10 +16,6 @@ class NumberSchema extends Schema {
   static getTypePredicate() {
     return (v) => v === undefined || v === null || typeof v === 'number';
   }
-
-  static getRequiredPredicate() {
-    return (v) => v !== undefined && v !== null;
-  }
 }
 
 export default NumberSchema;
